@@ -1,0 +1,53 @@
+     appBar: AppBar(
+        title: Text('Screen 3'),
+      ),
+      body: SafeArea(child: Padding(
+        padding: const EdgeInsets.all(20.0),
+        child: Column(
+          children: [
+            TextFormField(
+              decoration: InputDecoration(
+                border: OutlineInputBorder(),
+                label: Text('Name'),
+                hintText: 'Complete Name',
+                suffixIcon: Icon(Icons.person),
+                suffixIconColor: Colors.black,
+              ),
+            ),
+            SizedBox(
+              height: 10,
+            ),
+            TextFormField(
+              decoration: InputDecoration(
+                border: OutlineInputBorder(),
+                label: Text('Address'),
+                hintText: 'Complete Address',
+                suffixIcon: Icon(Icons.pin_drop),
+                suffixIconColor: Colors.black,
+              ),
+            ),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.end,
+              children: [
+                IconButton(onPressed: () {},
+                    icon: Icon(
+                      Icons.clear,
+                      size: 40,color:
+                    Colors.orange,)
+                ),
+                IconButton(onPressed: () {},
+                    icon: Icon(
+                      Icons.save,
+                      size: 40,color:
+                    Colors.red,)
+                ),
+              ],
+            )
+          ],
+        ),
+      )
+
+      ),
+    );
+  }
+}
