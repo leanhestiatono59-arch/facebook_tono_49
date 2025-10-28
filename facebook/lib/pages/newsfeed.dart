@@ -1,5 +1,6 @@
 import 'package:facebook/model/story_model.dart';
 import 'package:facebook/widgets/createpost.dart';
+import 'package:facebook/widgets/newsfeed.post.dart';
 import 'package:facebook/widgets/storieslist.dart';
 import 'package:flutter/material.dart';
 
@@ -58,13 +59,25 @@ List<StoryModel>stories = [
           DrawerButton(),
         ],
       ),
-      body: Column(
-        children: [Createpost(),
-        StoriesList(
-        stories: stories,
-        onStoryTap: (story) {},
+      body:SingleChildScrollView(
+        child: Column(
+          children: [Createpost(),
+          StoriesList(
+          stories: stories,
+          onStoryTap: (story) {},
+          ),
+          NewsFeedPost(),
+          NewsFeedPost(
+            name: "juan",
+            caption: "Having a great day!",
+            imageurl: "assets/myday/myday2.jpg"),
+          
+          NewsFeedPost(
+            name: "Ann",
+            caption: "Stories",
+            imageurl: "assets/myday/myday4.jpg"),
+          ],
         ),
-        ],
       ),
     );
   }
